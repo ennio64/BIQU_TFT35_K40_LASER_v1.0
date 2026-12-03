@@ -1,0 +1,12 @@
+Material Test footer marquee
+
+The Material Test screen now displays the message:
+"Click on the Matrix to enter parameter setting"
+
+The marquee uses the existing GUI SCROLL widget and is clipped to the footer
+strip x=142..385, y=294..312. The common footer and its IDLE indicator are
+not redrawn or modified by the marquee. The existing controller status refresh
+remains in place.
+
+Validation: source-level change and ZIP integrity only. No firmware build or
+physical TFT test has been performed.
